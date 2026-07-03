@@ -20,23 +20,23 @@ you should load the Master-OpenHarrier.FCStd file, which will load the entire mo
 ## Directory structure:
 
 OfficialOpenHarrierModel\
-+---> \Construction\
+* Construction
             This folder structure contains sub-folders of files exported from the FreeCAD model for the purposes of 3D printing or construction.
             Files are organized under sub-folders similiar to the prefixes.
-    +----> \Arduino\
+** Arduino\
                 This folder contains AS-IS Arduino code that I have used in my own cockpit.
-+---> \Blender\
+** Blender\
             This folder will be used to contain Blender files for 3D rendering of visuals
-+---> \Screenshots\
+** \Screenshots\
             This folder will be used to save screenshots of the OpenHarrier model or 3D renders of the model (from Blender).
     
 
-In the main folder, files are organized with the following name prefixes:\
-Master-*.FCStd      = Master file.  Load this and you load the entire model.\
-Section-*.FCStd     = Section file.  Load this and you'll load only the models used in that section.\
-Panel-*.FCStd       = Panels.\
-Instrument-*.FCStd  = Instruments, such as the standby flight instruments.\
-Part-*.FCStd        = Models of parts, such as switches, OLED or LCD displays, or various sub-parts of a model so that they can be linked to multiple parts of the project.\
+In the main folder, files are organized with the following name prefixes:  
+Master-*.FCStd      = Master file.  Load this and you load the entire model.  
+Section-*.FCStd     = Section file.  Load this and you'll load only the models used in that section.  
+Panel-*.FCStd       = Panels.  
+Instrument-*.FCStd  = Instruments, such as the standby flight instruments.  
+Part-*.FCStd        = Models of parts, such as switches, OLED or LCD displays, or various sub-parts of a model so that they can be linked to multiple parts of the project.  
 
 
 ## KNOWN ISSUES:
