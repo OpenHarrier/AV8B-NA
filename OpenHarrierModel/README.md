@@ -3,7 +3,7 @@ This is the official FreeCAD Model for OpenHarrier.
 
 As of this writing (July 3, 2026), we are using FreeCAD 1.1 (official stable release).  
 
-#DISCLAIMER:\
+## DISCLAIMER:\
 This model (and any Harrier Model, for that matter) is not 100% perfect.  We've attempted to make the model as accurate as possible based on the very few dimensions that we've been able to curate.  Note that in some cases, dimensions are approximate as there have been multiple measurements made by multiple 
 people that all differ from each other.  In those cases, we'd attempted to approximate to what "seems" 
 to be the most realistic.  Everything else is interpolated based off of the known dimensions.  
@@ -17,7 +17,7 @@ the aft of the cockpit.  We've chosen to reflect the real cockpit in this respec
 If you want to load the entire model with all of the sub-assemblies,
 you should load the Master-OpenHarrier.FCStd file, which will load the entire model.  On my 20-core Intel i7, this takes just over 3 minutes to load!
 
-Directory structure:
+## Directory structure:
 
 OfficialOpenHarrierModel\
 +---> \Construction\
@@ -39,7 +39,7 @@ Instrument-*.FCStd  = Instruments, such as the standby flight instruments.\
 Part-*.FCStd        = Models of parts, such as switches, OLED or LCD displays, or various sub-parts of a model so that they can be linked to multiple parts of the project.\
 
 
-KNOWN ISSUES:
+## KNOWN ISSUES:
 * The UFC model is 20% larger than the real model.  This will be redone in the future to make it accurate.
 * The structures for the left and right consoles are in the process of being refactored.
 * The canopy ring is twice as thick as the real canopy ring - this was done to beef it up since mine is made from MDF and I wanted to protect it against being snapped. We will design 2 different versions of the canopy ring - one that can be fabricated to accurte dimensions from metal, and one that can be made via wood.
