@@ -23,11 +23,11 @@ OfficialOpenHarrierModel\
 * Construction
             This folder structure contains sub-folders of files exported from the FreeCAD model for the purposes of 3D printing or construction.
             Files are organized under sub-folders similiar to the prefixes.
-** Arduino\
+  * Arduino\
                 This folder contains AS-IS Arduino code that I have used in my own cockpit.
-** Blender\
+  * Blender\
             This folder will be used to contain Blender files for 3D rendering of visuals
-** \Screenshots\
+  * Screenshots\
             This folder will be used to save screenshots of the OpenHarrier model or 3D renders of the model (from Blender).
     
 
