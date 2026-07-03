@@ -3,7 +3,8 @@ This is the official FreeCAD Model for OpenHarrier.
 
 As of this writing (July 3, 2026), we are using FreeCAD 1.1 (official stable release).  
 
-DISCLAIMER:  This model (and any Harrier Model, for that matter) is not 100% perfect.  We've attempted to make the model as accurate as possible based on the very few dimensions that we've been able to curate.  Note that in some cases, dimensions are approximate as there have been multiple measurements made by multiple 
+#DISCLAIMER:\
+This model (and any Harrier Model, for that matter) is not 100% perfect.  We've attempted to make the model as accurate as possible based on the very few dimensions that we've been able to curate.  Note that in some cases, dimensions are approximate as there have been multiple measurements made by multiple 
 people that all differ from each other.  In those cases, we'd attempted to approximate to what "seems" 
 to be the most realistic.  Everything else is interpolated based off of the known dimensions.  
 Will it be a perfect match for a real Harrier cockpit?  No, but it should be close.  
@@ -19,23 +20,23 @@ you should load the Master-OpenHarrier.FCStd file, which will load the entire mo
 Directory structure:
 
 OfficialOpenHarrierModel\
-+---> \Construction
++---> \Construction\
             This folder structure contains sub-folders of files exported from the FreeCAD model for the purposes of 3D printing or construction.
             Files are organized under sub-folders similiar to the prefixes.
-    +----> \Arduino  
+    +----> \Arduino\
                 This folder contains AS-IS Arduino code that I have used in my own cockpit.
-+---> \Blender
++---> \Blender\
             This folder will be used to contain Blender files for 3D rendering of visuals
-+---> \Screenshots
++---> \Screenshots\
             This folder will be used to save screenshots of the OpenHarrier model or 3D renders of the model (from Blender).
     
 
-In the main folder, files are organized with the following name prefixes:
-Master-*.FCStd      = Master file.  Load this and you load the entire model.
-Section-*.FCStd     = Section file.  Load this and you'll load only the models used in that section.
-Panel-*.FCStd       = Panels.
-Instrument-*.FCStd  = Instruments, such as the standby flight instruments.
-Part-*.FCStd        = Models of parts, such as switches, OLED or LCD displays, or various sub-parts of a model so that they can be linked to multiple parts of the project.
+In the main folder, files are organized with the following name prefixes:\
+Master-*.FCStd      = Master file.  Load this and you load the entire model.\
+Section-*.FCStd     = Section file.  Load this and you'll load only the models used in that section.\
+Panel-*.FCStd       = Panels.\
+Instrument-*.FCStd  = Instruments, such as the standby flight instruments.\
+Part-*.FCStd        = Models of parts, such as switches, OLED or LCD displays, or various sub-parts of a model so that they can be linked to multiple parts of the project.\
 
 
 KNOWN ISSUES:
