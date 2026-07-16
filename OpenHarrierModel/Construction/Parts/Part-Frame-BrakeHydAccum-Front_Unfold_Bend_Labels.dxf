@@ -1,0 +1,4280 @@
+999
+FreeCAD v1.1 20260325 (Git shallow)
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1014
+  9
+$ACADMAINTVER
+ 70
+     9
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$TEXTSTYLE
+  7
+STANDARD
+  9
+$DIMSTYLE
+  2
+STANDARD
+  9
+$DIMTXSTY
+  7
+STANDARD
+  9
+$CMLSTYLE
+  2
+STANDARD
+  9
+$LUNITS
+ 70
+2
+  9
+$INSUNITS
+ 70
+4
+  9
+$PEXTMAX
+ 10
+50
+ 20
+50
+ 30
+50
+  9
+$PEXTMIN
+ 10
+0
+ 20
+0
+ 30
+0
+  9
+$HANDSEED
+  5
+FFFF
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+        0
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+XRECORD
+  2
+AcDbXrecord
+  3
+ObjectDBX Classes
+ 90
+        0
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+LWPOLYLINE
+  2
+AcDbPolyline
+  3
+ObjectDBX Classes
+ 90
+        0
+280
+     0
+281
+     1
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+20
+330
+0
+100
+AcDbSymbolTable
+ 70
+     1
+  0
+VPORT
+  5
+21
+330
+20
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*ACTIVE
+ 70
+     0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+22
+330
+0
+100
+AcDbSymbolTable
+ 70
+     1
+  0
+LTYPE
+  5
+23
+330
+21
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+BYBLOCK
+ 70
+     0
+  3
+
+ 72
+    65
+ 73
+     0
+ 40
+0.0
+  0
+LTYPE
+  5
+24
+330
+21
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+BYLAYER
+ 70
+     0
+  3
+
+ 72
+    65
+ 73
+     0
+ 40
+0.0
+  0
+LTYPE
+  5
+25
+330
+21
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CONTINUOUS
+ 70
+     0
+  3
+Solid line
+ 72
+    65
+ 73
+     0
+ 40
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+A9A
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+LAYER
+  5
+A9B
+330
+A9A
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+   0
+ 62
+   7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+A9C
+330
+A9A
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+none
+ 70
+    0
+ 62
+    7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+A9D
+330
+A9A
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Body_Unfold006_Sketch_Bend_Labels
+ 70
+    0
+ 62
+    7
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+70
+330
+0
+100
+AcDbSymbolTable
+ 70
+     2
+  0
+STYLE
+  5
+71
+330
+70
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+STANDARD
+ 70
+     0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+     0
+ 42
+2.5
+  3
+arial.ttf
+  4
+
+  0
+STYLE
+  5
+72
+330
+70
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+ANNOTATIVE
+ 70
+     0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+     0
+ 42
+2.5
+  3
+arial.ttf
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+73
+330
+0
+100
+AcDbSymbolTable
+ 70
+     0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+74
+330
+0
+100
+AcDbSymbolTable
+ 70
+     0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+75
+330
+0
+100
+AcDbSymbolTable
+ 70
+     2
+  0
+APPID
+  5
+76
+330
+75
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+     0
+  0
+APPID
+  5
+77
+330
+75
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACADANNOTATIVE
+ 70
+     0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+78
+330
+0
+100
+AcDbSymbolTable
+ 70
+     2
+  0
+DIMSTYLE
+105
+79
+330
+78
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+STANDARD
+ 70
+     0
+  3
+
+  4
+
+  5
+
+  6
+
+  7
+
+ 40
+0.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874016
+144
+1.0
+145
+0.0
+146
+1.0
+147
+0.625
+ 71
+     0
+ 72
+     0
+ 73
+     0
+ 74
+     0
+ 75
+     0
+ 76
+     0
+ 77
+     1
+ 78
+     8
+170
+     0
+171
+     3
+172
+     1
+173
+     0
+174
+     0
+175
+     0
+176
+     0
+177
+     0
+178
+     0
+270
+     2
+271
+     2
+272
+     2
+273
+     2
+274
+     3
+340
+71
+275
+     0
+280
+     0
+281
+     0
+282
+     0
+283
+     0
+284
+     8
+285
+     0
+286
+     0
+287
+     3
+288
+     0
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+A01
+330
+0
+100
+AcDbSymbolTable
+  70
+5
+  0
+BLOCK_RECORD
+  5
+A02
+330
+A01
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*MODEL_SPACE
+  0
+BLOCK_RECORD
+  5
+A03
+330
+A01
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*PAPER_SPACE
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+A04
+330
+A02
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*MODEL_SPACE
+ 70
+   0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*MODEL_SPACE
+  1
+ 
+  0
+ENDBLK
+  5
+A05
+330
+A02
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+A06
+330
+A03
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockBegin
+  2
+*PAPER_SPACE
+ 70
+   0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*PAPER_SPACE
+  1
+ 
+  0
+ENDBLK
+  5
+A07
+330
+A03
+100
+AcDbEntity
+ 67
+    1
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LINE
+  5
+A08
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+58.085857343
+ 20
+15.664704921
+ 30
+0.000000000
+ 11
+58.685857343
+ 21
+15.664704921
+ 31
+0.000000000
+  0
+LINE
+  5
+A09
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+58.685857343
+ 20
+15.664704921
+ 30
+0.000000000
+ 11
+58.685857343
+ 21
+13.664704921
+ 31
+0.000000000
+  0
+LINE
+  5
+A0A
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+58.085857343
+ 20
+13.664704921
+ 30
+0.000000000
+ 11
+59.285857343
+ 21
+13.664704921
+ 31
+0.000000000
+  0
+LINE
+  5
+A0B
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+60.885857343
+ 20
+13.664704921
+ 30
+0.000000000
+ 11
+59.685857343
+ 21
+13.664704921
+ 31
+0.000000000
+  0
+LINE
+  5
+A0C
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+59.685857343
+ 20
+13.664704921
+ 30
+0.000000000
+ 11
+59.685857343
+ 21
+14.464704921
+ 31
+0.000000000
+  0
+ARC
+  5
+A0D
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+60.085857343
+ 20
+14.464704921
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+90.000000000
+ 51
+180.000000000
+  0
+LINE
+  5
+A0E
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+60.485857343
+ 20
+14.864704921
+ 30
+0.000000000
+ 11
+60.085857343
+ 21
+14.864704921
+ 31
+0.000000000
+  0
+ARC
+  5
+A0F
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+60.485857343
+ 20
+15.264704921
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-90.000000000
+ 51
+90.000000000
+  0
+LINE
+  5
+A10
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+60.085857343
+ 20
+15.664704921
+ 30
+0.000000000
+ 11
+60.485857343
+ 21
+15.664704921
+ 31
+0.000000000
+  0
+ARC
+  5
+A11
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+60.085857343
+ 20
+15.264704921
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+90.000000000
+ 51
+-180.000000000
+  0
+LINE
+  5
+A12
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+61.685857343
+ 20
+15.664704921
+ 30
+0.000000000
+ 11
+61.285857343
+ 21
+14.064704921
+ 31
+0.000000000
+  0
+LINE
+  5
+A13
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+61.285857343
+ 20
+14.064704921
+ 30
+0.000000000
+ 11
+62.485857343
+ 21
+14.064704921
+ 31
+0.000000000
+  0
+LINE
+  5
+A14
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+62.085857343
+ 20
+13.664704921
+ 30
+0.000000000
+ 11
+62.085857343
+ 21
+14.864704921
+ 31
+0.000000000
+  0
+CIRCLE
+  5
+A15
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+63.485857343
+ 20
+13.864704921
+ 30
+0.000000000
+ 40
+0.200000000
+  0
+LINE
+  5
+A16
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+65.685857343
+ 20
+15.664704921
+ 30
+0.000000000
+ 11
+64.485857343
+ 21
+15.664704921
+ 31
+0.000000000
+  0
+LINE
+  5
+A17
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+64.485857343
+ 20
+15.664704921
+ 30
+0.000000000
+ 11
+64.485857343
+ 21
+14.864704921
+ 31
+0.000000000
+  0
+LINE
+  5
+A18
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+64.485857343
+ 20
+14.864704921
+ 30
+0.000000000
+ 11
+65.285857343
+ 21
+14.864704921
+ 31
+0.000000000
+  0
+ARC
+  5
+A19
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+65.285857343
+ 20
+14.464704921
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+0.000000000
+ 51
+90.000000000
+  0
+LINE
+  5
+A1A
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+65.685857343
+ 20
+14.464704921
+ 30
+0.000000000
+ 11
+65.685857343
+ 21
+14.064704921
+ 31
+0.000000000
+  0
+ARC
+  5
+A1B
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+65.285857343
+ 20
+14.064704921
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-90.000000000
+ 51
+-0.000000000
+  0
+LINE
+  5
+A1C
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+65.285857343
+ 20
+13.664704921
+ 30
+0.000000000
+ 11
+64.485857343
+ 21
+13.664704921
+ 31
+0.000000000
+  0
+CIRCLE
+  5
+A1D
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+66.485857343
+ 20
+15.264704921
+ 30
+0.000000000
+ 40
+0.400000000
+  0
+LINE
+  5
+A1E
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+32.238525569
+ 20
+48.427911779
+ 30
+0.000000000
+ 11
+32.558346280
+ 21
+47.271315603
+ 31
+0.000000000
+  0
+LINE
+  5
+A1F
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+33.628783330
+ 20
+47.152300804
+ 30
+0.000000000
+ 11
+33.788693686
+ 21
+46.574002717
+ 31
+0.000000000
+  0
+LINE
+  5
+A20
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+33.788693686
+ 20
+46.574002717
+ 30
+0.000000000
+ 11
+31.861033394
+ 21
+46.040968198
+ 31
+0.000000000
+  0
+LINE
+  5
+A21
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+31.701123038
+ 20
+46.619266286
+ 30
+0.000000000
+ 11
+32.020943749
+ 21
+45.462670110
+ 31
+0.000000000
+  0
+LINE
+  5
+A22
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+34.055210945
+ 20
+45.610172571
+ 30
+0.000000000
+ 11
+34.215121301
+ 21
+45.031874483
+ 31
+0.000000000
+  0
+LINE
+  5
+A23
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+34.215121301
+ 20
+45.031874483
+ 30
+0.000000000
+ 11
+32.287461009
+ 21
+44.498839964
+ 31
+0.000000000
+  0
+LINE
+  5
+A24
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+32.127550653
+ 20
+45.077138052
+ 30
+0.000000000
+ 11
+32.447371364
+ 21
+43.920541877
+ 31
+0.000000000
+  0
+LINE
+  5
+A25
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+34.801459271
+ 20
+42.911448162
+ 30
+0.000000000
+ 11
+34.481638560
+ 21
+44.068044337
+ 31
+0.000000000
+  0
+LINE
+  5
+A26
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+34.481638560
+ 20
+44.068044337
+ 30
+0.000000000
+ 11
+33.710574443
+ 21
+43.854830529
+ 31
+0.000000000
+  0
+LINE
+  5
+A27
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+33.710574443
+ 20
+43.854830529
+ 30
+0.000000000
+ 11
+33.923788251
+ 21
+43.083766413
+ 31
+0.000000000
+  0
+ARC
+  5
+A28
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+33.538256192
+ 20
+42.977159509
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-74.542871893
+ 51
+15.457128107
+  0
+LINE
+  5
+A29
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+33.644863096
+ 20
+42.591627450
+ 30
+0.000000000
+ 11
+33.259331038
+ 21
+42.485020547
+ 31
+0.000000000
+  0
+ARC
+  5
+A2A
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+33.152724134
+ 20
+42.870552605
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-164.542871893
+ 51
+-74.542871893
+  0
+LINE
+  5
+A2B
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+32.767192076
+ 20
+42.763945701
+ 30
+0.000000000
+ 11
+32.553978268
+ 21
+43.535009818
+ 31
+0.000000000
+  0
+CIRCLE
+  5
+A2C
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+33.333082268
+ 20
+41.467886949
+ 30
+0.000000000
+ 40
+0.200000000
+  0
+LINE
+  5
+A2D
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+34.883250385
+ 20
+39.613977887
+ 30
+0.000000000
+ 11
+34.670036577
+ 21
+40.385042004
+ 31
+0.000000000
+  0
+ARC
+  5
+A2E
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+35.055568636
+ 20
+40.491648907
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+15.457128107
+ 51
+-164.542871893
+  0
+LINE
+  5
+A2F
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+35.441100694
+ 20
+40.598255811
+ 30
+0.000000000
+ 11
+35.547707598
+ 21
+40.212723753
+ 31
+0.000000000
+  0
+ARC
+  5
+A30
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+35.162175539
+ 20
+40.106116849
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-74.542871893
+ 51
+15.457128107
+  0
+LINE
+  5
+A31
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+35.268782443
+ 20
+39.720584791
+ 30
+0.000000000
+ 11
+34.112186268
+ 21
+39.400764079
+ 31
+0.000000000
+  0
+ARC
+  5
+A32
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+34.005579364
+ 20
+39.786296138
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-164.542871893
+ 51
+-74.542871893
+  0
+LINE
+  5
+A33
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+33.620047306
+ 20
+39.679689234
+ 30
+0.000000000
+ 11
+33.513440402
+ 21
+40.065221292
+ 31
+0.000000000
+  0
+ARC
+  5
+A34
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+33.898972460
+ 20
+40.171828196
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+105.457128107
+ 51
+-164.542871893
+  0
+LINE
+  5
+A35
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+36.080742116
+ 20
+38.285063461
+ 30
+0.000000000
+ 11
+35.760921405
+ 21
+39.441659636
+ 31
+0.000000000
+  0
+LINE
+  5
+A36
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+35.760921405
+ 20
+39.441659636
+ 30
+0.000000000
+ 11
+34.989857288
+ 21
+39.228445828
+ 31
+0.000000000
+  0
+LINE
+  5
+A37
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+34.989857288
+ 20
+39.228445828
+ 30
+0.000000000
+ 11
+35.203071096
+ 21
+38.457381711
+ 31
+0.000000000
+  0
+ARC
+  5
+A38
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+34.817539037
+ 20
+38.350774808
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-74.542871893
+ 51
+15.457128107
+  0
+LINE
+  5
+A39
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+34.924145941
+ 20
+37.965242749
+ 30
+0.000000000
+ 11
+34.538613883
+ 21
+37.858635846
+ 31
+0.000000000
+  0
+ARC
+  5
+A3A
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+34.432006979
+ 20
+38.244167904
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-164.542871893
+ 51
+-74.542871893
+  0
+LINE
+  5
+A3B
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+34.046474921
+ 20
+38.137561000
+ 30
+0.000000000
+ 11
+33.833261113
+ 21
+38.908625117
+ 31
+0.000000000
+  0
+CIRCLE
+  5
+A3C
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+35.908423865
+ 20
+37.407392440
+ 30
+0.000000000
+ 40
+0.400000000
+  0
+LINE
+  5
+A3D
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+50.047918873
+ 20
+73.012169769
+ 30
+0.000000000
+ 11
+50.647918873
+ 21
+73.012169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A3E
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+50.647918873
+ 20
+73.012169769
+ 30
+0.000000000
+ 11
+50.647918873
+ 21
+71.012169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A3F
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+50.047918873
+ 20
+71.012169769
+ 30
+0.000000000
+ 11
+51.247918873
+ 21
+71.012169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A40
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+52.847918873
+ 20
+73.012169769
+ 30
+0.000000000
+ 11
+51.647918873
+ 21
+73.012169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A41
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+51.647918873
+ 20
+73.012169769
+ 30
+0.000000000
+ 11
+51.647918873
+ 21
+72.212169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A42
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+51.647918873
+ 20
+72.212169769
+ 30
+0.000000000
+ 11
+52.447918873
+ 21
+72.212169769
+ 31
+0.000000000
+  0
+ARC
+  5
+A43
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+52.447918873
+ 20
+71.812169769
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-0.000000000
+ 51
+90.000000000
+  0
+LINE
+  5
+A44
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+52.847918873
+ 20
+71.812169769
+ 30
+0.000000000
+ 11
+52.847918873
+ 21
+71.412169769
+ 31
+0.000000000
+  0
+ARC
+  5
+A45
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+52.447918873
+ 20
+71.412169769
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-90.000000000
+ 51
+-0.000000000
+  0
+LINE
+  5
+A46
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+52.447918873
+ 20
+71.012169769
+ 30
+0.000000000
+ 11
+51.647918873
+ 21
+71.012169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A47
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+54.447918873
+ 20
+73.012169769
+ 30
+0.000000000
+ 11
+53.247918873
+ 21
+73.012169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A48
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+53.247918873
+ 20
+73.012169769
+ 30
+0.000000000
+ 11
+53.247918873
+ 21
+72.212169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A49
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+53.247918873
+ 20
+72.212169769
+ 30
+0.000000000
+ 11
+54.047918873
+ 21
+72.212169769
+ 31
+0.000000000
+  0
+ARC
+  5
+A4A
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+54.047918873
+ 20
+71.812169769
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+0.000000000
+ 51
+90.000000000
+  0
+LINE
+  5
+A4B
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+54.447918873
+ 20
+71.812169769
+ 30
+0.000000000
+ 11
+54.447918873
+ 21
+71.412169769
+ 31
+0.000000000
+  0
+ARC
+  5
+A4C
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+54.047918873
+ 20
+71.412169769
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-90.000000000
+ 51
+-0.000000000
+  0
+LINE
+  5
+A4D
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+54.047918873
+ 20
+71.012169769
+ 30
+0.000000000
+ 11
+53.247918873
+ 21
+71.012169769
+ 31
+0.000000000
+  0
+CIRCLE
+  5
+A4E
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+55.447918873
+ 20
+71.212169769
+ 30
+0.000000000
+ 40
+0.200000000
+  0
+LINE
+  5
+A4F
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+57.647918873
+ 20
+73.012169769
+ 30
+0.000000000
+ 11
+56.447918873
+ 21
+73.012169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A50
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+56.447918873
+ 20
+73.012169769
+ 30
+0.000000000
+ 11
+56.447918873
+ 21
+72.212169769
+ 31
+0.000000000
+  0
+LINE
+  5
+A51
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+56.447918873
+ 20
+72.212169769
+ 30
+0.000000000
+ 11
+57.247918873
+ 21
+72.212169769
+ 31
+0.000000000
+  0
+ARC
+  5
+A52
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+57.247918873
+ 20
+71.812169769
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-0.000000000
+ 51
+90.000000000
+  0
+LINE
+  5
+A53
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+57.647918873
+ 20
+71.812169769
+ 30
+0.000000000
+ 11
+57.647918873
+ 21
+71.412169769
+ 31
+0.000000000
+  0
+ARC
+  5
+A54
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+57.247918873
+ 20
+71.412169769
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-90.000000000
+ 51
+-0.000000000
+  0
+LINE
+  5
+A55
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+57.247918873
+ 20
+71.012169769
+ 30
+0.000000000
+ 11
+56.447918873
+ 21
+71.012169769
+ 31
+0.000000000
+  0
+CIRCLE
+  5
+A56
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+58.447918873
+ 20
+72.612169769
+ 30
+0.000000000
+ 40
+0.400000000
+  0
+LINE
+  5
+A57
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+87.134103152
+ 20
+45.154606510
+ 30
+0.000000000
+ 11
+87.134103152
+ 21
+43.954606510
+ 31
+0.000000000
+  0
+LINE
+  5
+A58
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+87.334103152
+ 20
+42.354606510
+ 30
+0.000000000
+ 11
+87.334103152
+ 21
+43.154606510
+ 31
+0.000000000
+  0
+ARC
+  5
+A59
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+87.734103152
+ 20
+43.154606510
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+0.000000000
+ 51
+180.000000000
+  0
+LINE
+  5
+A5A
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+88.134103152
+ 20
+43.154606510
+ 30
+0.000000000
+ 11
+88.134103152
+ 21
+42.754606510
+ 31
+0.000000000
+  0
+ARC
+  5
+A5B
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+87.734103152
+ 20
+42.754606510
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-90.000000000
+ 51
+0.000000000
+  0
+LINE
+  5
+A5C
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+87.734103152
+ 20
+42.354606510
+ 30
+0.000000000
+ 11
+86.534103152
+ 21
+42.354606510
+ 31
+0.000000000
+  0
+ARC
+  5
+A5D
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+86.534103152
+ 20
+42.754606510
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-180.000000000
+ 51
+-90.000000000
+  0
+LINE
+  5
+A5E
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+86.134103152
+ 20
+42.754606510
+ 30
+0.000000000
+ 11
+86.134103152
+ 21
+43.154606510
+ 31
+0.000000000
+  0
+ARC
+  5
+A5F
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+86.534103152
+ 20
+43.154606510
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+90.000000000
+ 51
+180.000000000
+  0
+LINE
+  5
+A60
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+86.534103152
+ 20
+41.954606510
+ 30
+0.000000000
+ 11
+87.734103152
+ 21
+41.954606510
+ 31
+0.000000000
+  0
+ARC
+  5
+A61
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+87.734103152
+ 20
+41.554606510
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+0.000000000
+ 51
+90.000000000
+  0
+LINE
+  5
+A62
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+88.134103152
+ 20
+41.554606510
+ 30
+0.000000000
+ 11
+88.134103152
+ 21
+41.154606510
+ 31
+0.000000000
+  0
+ARC
+  5
+A63
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+87.734103152
+ 20
+41.154606510
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-90.000000000
+ 51
+-0.000000000
+  0
+LINE
+  5
+A64
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+87.734103152
+ 20
+40.754606510
+ 30
+0.000000000
+ 11
+86.534103152
+ 21
+40.754606510
+ 31
+0.000000000
+  0
+ARC
+  5
+A65
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+86.534103152
+ 20
+41.154606510
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-180.000000000
+ 51
+-90.000000000
+  0
+LINE
+  5
+A66
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+86.134103152
+ 20
+41.154606510
+ 30
+0.000000000
+ 11
+86.134103152
+ 21
+41.554606510
+ 31
+0.000000000
+  0
+ARC
+  5
+A67
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+86.534103152
+ 20
+41.554606510
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+90.000000000
+ 51
+180.000000000
+  0
+CIRCLE
+  5
+A68
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+87.734103152
+ 20
+39.954606510
+ 30
+0.000000000
+ 40
+0.400000000
+  0
+LINE
+  5
+A69
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+19.876686914
+ 20
+108.519542638
+ 30
+0.000000000
+ 11
+20.073711130
+ 21
+107.335827529
+ 31
+0.000000000
+  0
+LINE
+  5
+A6A
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.125815126
+ 20
+107.105442672
+ 30
+0.000000000
+ 11
+21.224327233
+ 21
+106.513585118
+ 31
+0.000000000
+  0
+LINE
+  5
+A6B
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.224327233
+ 20
+106.513585118
+ 30
+0.000000000
+ 11
+19.251468719
+ 21
+106.185211426
+ 31
+0.000000000
+  0
+LINE
+  5
+A6C
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+19.152956611
+ 20
+106.777068980
+ 30
+0.000000000
+ 11
+19.349980826
+ 21
+105.593353871
+ 31
+0.000000000
+  0
+LINE
+  5
+A6D
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.388514079
+ 20
+105.527155861
+ 30
+0.000000000
+ 11
+21.487026187
+ 21
+104.935298306
+ 31
+0.000000000
+  0
+LINE
+  5
+A6E
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.487026187
+ 20
+104.935298306
+ 30
+0.000000000
+ 11
+19.514167673
+ 21
+104.606924614
+ 31
+0.000000000
+  0
+LINE
+  5
+A6F
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+19.415655565
+ 20
+105.198782168
+ 30
+0.000000000
+ 11
+19.612679780
+ 21
+104.015067060
+ 31
+0.000000000
+  0
+LINE
+  5
+A70
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.848237249
+ 20
+102.765153941
+ 30
+0.000000000
+ 11
+21.651213033
+ 21
+103.948869049
+ 31
+0.000000000
+  0
+LINE
+  5
+A71
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.651213033
+ 20
+103.948869049
+ 30
+0.000000000
+ 11
+20.862069628
+ 21
+103.817519572
+ 31
+0.000000000
+  0
+LINE
+  5
+A72
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+20.862069628
+ 20
+103.817519572
+ 30
+0.000000000
+ 11
+20.993419104
+ 21
+103.028376166
+ 31
+0.000000000
+  0
+ARC
+  5
+A73
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+20.598847402
+ 20
+102.962701428
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-80.550000023
+ 51
+9.449999977
+  0
+LINE
+  5
+A74
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+20.664522140
+ 20
+102.568129725
+ 30
+0.000000000
+ 11
+20.269950437
+ 21
+102.502454987
+ 31
+0.000000000
+  0
+ARC
+  5
+A75
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+20.204275699
+ 20
+102.897026690
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-170.550000023
+ 51
+-80.550000023
+  0
+LINE
+  5
+A76
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+19.809703996
+ 20
+102.831351951
+ 30
+0.000000000
+ 11
+19.678354519
+ 21
+103.620495357
+ 31
+0.000000000
+  0
+CIRCLE
+  5
+A77
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+20.236851432
+ 20
+101.483188360
+ 30
+0.000000000
+ 40
+0.200000000
+  0
+LINE
+  5
+A78
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.584491751
+ 20
+99.477230840
+ 30
+0.000000000
+ 11
+21.453142274
+ 21
+100.266374246
+ 31
+0.000000000
+  0
+ARC
+  5
+A79
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+21.847713977
+ 20
+100.332048985
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+9.449999977
+ 51
+-170.550000023
+  0
+LINE
+  5
+A7A
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+22.242285680
+ 20
+100.397723723
+ 30
+0.000000000
+ 11
+22.307960418
+ 21
+100.003152020
+ 31
+0.000000000
+  0
+ARC
+  5
+A7B
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+21.913388715
+ 20
+99.937477282
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-80.550000023
+ 51
+9.449999977
+  0
+LINE
+  5
+A7C
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.979063454
+ 20
+99.542905579
+ 30
+0.000000000
+ 11
+20.795348345
+ 21
+99.345881363
+ 31
+0.000000000
+  0
+ARC
+  5
+A7D
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+20.729673606
+ 20
+99.740453066
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-170.550000023
+ 51
+-80.550000023
+  0
+LINE
+  5
+A7E
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+20.335101904
+ 20
+99.674778328
+ 30
+0.000000000
+ 11
+20.269427165
+ 21
+100.069350031
+ 31
+0.000000000
+  0
+ARC
+  5
+A7F
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+20.663998868
+ 20
+100.135024769
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+99.449999977
+ 51
+-170.550000023
+  0
+LINE
+  5
+A80
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+22.636334110
+ 20
+98.030293506
+ 30
+0.000000000
+ 11
+22.439309895
+ 21
+99.214008614
+ 31
+0.000000000
+  0
+LINE
+  5
+A81
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+22.439309895
+ 20
+99.214008614
+ 30
+0.000000000
+ 11
+21.650166489
+ 21
+99.082659138
+ 31
+0.000000000
+  0
+LINE
+  5
+A82
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.650166489
+ 20
+99.082659138
+ 30
+0.000000000
+ 11
+21.781515966
+ 21
+98.293515732
+ 31
+0.000000000
+  0
+ARC
+  5
+A83
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+21.386944263
+ 20
+98.227840993
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-80.550000023
+ 51
+9.449999977
+  0
+LINE
+  5
+A84
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+21.452619002
+ 20
+97.833269290
+ 30
+0.000000000
+ 11
+21.058047299
+ 21
+97.767594552
+ 31
+0.000000000
+  0
+ARC
+  5
+A85
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+20.992372560
+ 20
+98.162166255
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-170.550000023
+ 51
+-80.550000023
+  0
+LINE
+  5
+A86
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+20.597800857
+ 20
+98.096491516
+ 30
+0.000000000
+ 11
+20.466451380
+ 21
+98.885634922
+ 31
+0.000000000
+  0
+CIRCLE
+  5
+A87
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+22.373111884
+ 20
+97.175475362
+ 30
+0.000000000
+ 40
+0.400000000
+  0
+LINE
+  5
+A88
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+83.800770044
+ 20
+109.887899699
+ 30
+0.000000000
+ 11
+83.800770051
+ 21
+111.087899699
+ 31
+0.000000000
+  0
+LINE
+  5
+A89
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+83.600770060
+ 20
+112.687899700
+ 30
+0.000000000
+ 11
+83.600770055
+ 21
+111.887899700
+ 31
+0.000000000
+  0
+ARC
+  5
+A8A
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+83.200770055
+ 20
+111.887899702
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+179.999999672
+ 51
+-0.000000328
+  0
+LINE
+  5
+A8B
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+82.800770055
+ 20
+111.887899705
+ 30
+0.000000000
+ 11
+82.800770058
+ 21
+112.287899705
+ 31
+0.000000000
+  0
+ARC
+  5
+A8C
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+83.200770058
+ 20
+112.287899702
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+89.999999672
+ 51
+179.999999672
+  0
+LINE
+  5
+A8D
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+83.200770060
+ 20
+112.687899702
+ 30
+0.000000000
+ 11
+84.400770060
+ 21
+112.687899695
+ 31
+0.000000000
+  0
+ARC
+  5
+A8E
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+84.400770058
+ 20
+112.287899695
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-0.000000328
+ 51
+89.999999672
+  0
+LINE
+  5
+A8F
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+84.800770058
+ 20
+112.287899693
+ 30
+0.000000000
+ 11
+84.800770055
+ 21
+111.887899693
+ 31
+0.000000000
+  0
+ARC
+  5
+A90
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+84.400770055
+ 20
+111.887899695
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-90.000000328
+ 51
+-0.000000328
+  0
+LINE
+  5
+A91
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+84.400770062
+ 20
+113.087899695
+ 30
+0.000000000
+ 11
+83.200770062
+ 21
+113.087899702
+ 31
+0.000000000
+  0
+ARC
+  5
+A92
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+83.200770065
+ 20
+113.487899702
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+179.999999672
+ 51
+-90.000000328
+  0
+LINE
+  5
+A93
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+82.800770065
+ 20
+113.487899705
+ 30
+0.000000000
+ 11
+82.800770067
+ 21
+113.887899705
+ 31
+0.000000000
+  0
+ARC
+  5
+A94
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+83.200770067
+ 20
+113.887899702
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+89.999999672
+ 51
+179.999999672
+  0
+LINE
+  5
+A95
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+83.200770069
+ 20
+114.287899702
+ 30
+0.000000000
+ 11
+84.400770069
+ 21
+114.287899695
+ 31
+0.000000000
+  0
+ARC
+  5
+A96
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+84.400770067
+ 20
+113.887899695
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-0.000000328
+ 51
+89.999999672
+  0
+LINE
+  5
+A97
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbLine
+ 10
+84.800770067
+ 20
+113.887899693
+ 30
+0.000000000
+ 11
+84.800770065
+ 21
+113.487899693
+ 31
+0.000000000
+  0
+ARC
+  5
+A98
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+84.400770065
+ 20
+113.487899695
+ 30
+0.000000000
+ 40
+0.400000000
+100
+AcDbArc
+ 50
+-90.000000328
+ 51
+-0.000000328
+  0
+CIRCLE
+  5
+A99
+330
+A02
+100
+AcDbEntity
+  8
+Body_Unfold006_Sketch_Bend_Labels
+100
+AcDbCircle
+ 10
+83.200770074
+ 20
+115.087899702
+ 30
+0.000000000
+ 40
+0.400000000
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+F000
+330
+0
+100
+AcDbDictionary
+  3
+ACAD_GROUP
+350
+F001
+  0
+DICTIONARY
+  5
+F001
+330
+F000
+100
+AcDbDictionary
+  0
+ENDSEC
+  0
+EOF
