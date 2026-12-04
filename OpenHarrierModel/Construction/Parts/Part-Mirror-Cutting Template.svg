@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="11in"
+   height="8.5in"
+   viewBox="0 0 279.40001 215.9"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="Part-Mirror-Cutting Template.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.2"
+     inkscape:cx="358.75"
+     inkscape:cy="124.58333"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <g
+     id="Body236_cs"
+     transform="matrix(1,0,0,-1,99.74528,26.197631)"
+     style="stroke-width:0.5;stroke-dasharray:none">
+    <path
+       id="Body236_cs_w0000"
+       d="M 55.074249,-23.726814 A 2.36281,2.36281 0 0 0 59.6661,-23.9445 l 23.292763,-1.105892 A 6.19916,6.19916 0 0 1 89.4221,-18.2494 l -0.769782,7.800319 A 2.45277,2.45277 0 0 0 88.1829,-5.69286 L 87.412933,2.1074397 A 11.6048,11.6048 0 0 1 76.3913,12.5604 L 59.832952,13.313152 A 2.45277,2.45277 0 0 0 55.0585,13.5302 L 38.500237,14.282992 A 197.447,197.447 0 0 1 29.533,14.4867 l -59.066039,2.3e-5 A 197.447,197.447 0 0 1 -38.5002,14.283 L -55.058549,13.530209 A 2.45277,2.45277 0 0 0 -59.833,13.3132 L -76.391264,12.560368 A 11.6048,11.6048 0 0 1 -87.4129,2.10744 l -0.769972,-7.800299 A 2.45277,2.45277 0 0 0 -88.6523,-10.4491 l -0.769978,-7.800279 A 6.1989,6.1989 0 0 1 -82.9581,-25.0502 l 23.194578,1.105976 a 2.45271,2.45271 0 0 0 4.774022,0.226824 l 23.194751,1.105273 a 102.552,102.552 0 0 0 4.886249,0.116227 l 53.819594,-0.0025 a 102.551,102.551 0 0 0 4.887306,-0.1168 l 23.275849,-1.111614"
+       stroke="#191919"
+       stroke-width="0.7 px"
+       style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke-width:0.5;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none" />
+    <title
+       id="title1">b'Mirror Cutting Template'</title>
+  </g>
+  <g
+     id="g2"
+     transform="matrix(1,0,0,-1,99.965766,86.831312)"
+     style="stroke-width:0.5;stroke-dasharray:none">
+    <path
+       id="path1"
+       d="M 55.074249,-23.726814 A 2.36281,2.36281 0 0 0 59.6661,-23.9445 l 23.292763,-1.105892 A 6.19916,6.19916 0 0 1 89.4221,-18.2494 l -0.769782,7.800319 A 2.45277,2.45277 0 0 0 88.1829,-5.69286 L 87.412933,2.1074397 A 11.6048,11.6048 0 0 1 76.3913,12.5604 L 59.832952,13.313152 A 2.45277,2.45277 0 0 0 55.0585,13.5302 L 38.500237,14.282992 A 197.447,197.447 0 0 1 29.533,14.4867 l -59.066039,2.3e-5 A 197.447,197.447 0 0 1 -38.5002,14.283 L -55.058549,13.530209 A 2.45277,2.45277 0 0 0 -59.833,13.3132 L -76.391264,12.560368 A 11.6048,11.6048 0 0 1 -87.4129,2.10744 l -0.769972,-7.800299 A 2.45277,2.45277 0 0 0 -88.6523,-10.4491 l -0.769978,-7.800279 A 6.1989,6.1989 0 0 1 -82.9581,-25.0502 l 23.194578,1.105976 a 2.45271,2.45271 0 0 0 4.774022,0.226824 l 23.194751,1.105273 a 102.552,102.552 0 0 0 4.886249,0.116227 l 53.819594,-0.0025 a 102.551,102.551 0 0 0 4.887306,-0.1168 l 23.275849,-1.111614"
+       stroke="#191919"
+       stroke-width="0.7 px"
+       style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke-width:0.5;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none" />
+    <title
+       id="title2">b'Mirror Cutting Template'</title>
+  </g>
+</svg>
