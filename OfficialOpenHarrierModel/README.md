@@ -1,4 +1,7 @@
 # OfficialOpenHarrierModel
+
+#DO NOT USE THIS DIRECTORY.  THIS DIRECTORY IS DEPRECATED.  Please use the "OpenHarrierModel" directory instead.
+
 This is the official FreeCAD Model for OpenHarrier.
 
 As of this writing, the version of FreeCAD being used is 0.21.2.
