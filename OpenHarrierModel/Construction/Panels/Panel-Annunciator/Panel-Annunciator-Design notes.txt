@@ -1,0 +1,27 @@
+Corner annunciator notes
+
+MAX7219 chips
+
+number of LED's by column (from left to right):
+15  15  11  6  = 47
+
+So, a single MAX7219 should be able to drive all 47 outputs (since it handles 64 outputs).  
+
+We could also possibly add a connector or to so that we could drive an additional 17 outputs for some other purpose.  Like maybe SIM "paused" state or something.
+
+Another awesome thing about the MAX7219 is there is an Arduino library for it, and the chip itself has 16 levels of intensity!
+So it should be really easy to adjust the brightness from DCS itself!
+
+I think I would use an Arduino Micro for the annunciator project because of it's simplicity.
+
+This link has some good info for how to use a MAX7219 with an Arduino:
+https://tronixstuff.com/2013/10/11/tutorial-arduino-max7219-led-display-driver-ic/
+
+====================
+Design notes:
+If I divide 48 / 8, I would have 6 rows and 1 extra LED.  That leaves 2 rows for an additional 16 unused indicators.
+
+
+
+
+
